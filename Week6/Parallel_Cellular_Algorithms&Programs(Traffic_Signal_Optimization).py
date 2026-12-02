@@ -1,4 +1,5 @@
 
+print("Name : Niraj V , USN : 1BM24CS192")
 grid = [
     {"green": 12, "cars": 55},  # Intersection 0: High queue, short light
     {"green": 50, "cars": 6},   # Intersection 1: Low queue, overly long light
