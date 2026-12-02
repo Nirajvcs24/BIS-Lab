@@ -1,5 +1,6 @@
 import random, math
 
+print("Name : Niraj V , USN : 1BM24CS192")
 routers = ["R0 (Src)", "R1", "R2", "R3", "R4 (Dst)"]
 latency = [
     [0,  4,  9, 99, 99],
