@@ -1,7 +1,7 @@
 import random
 
-# Problem: Maximize value within capacity = 10
-items = [(6, 30), (3, 14), (4, 16), (2, 9)]  # (weight/resource, value)
+print("Name : Niraj V , USN : 1BM24CS192")
+items = [(6, 30), (3, 14), (4, 16), (2, 9)]  
 CAP = 10
 
 print(f"Capacity: {CAP} | Items (Weight, Value): {items}")
@@ -11,10 +11,8 @@ def fitness(ind):
     v = sum(items[i][1] for i, bit in enumerate(ind) if bit)
     return v if w <= CAP else 0
 
-# Initialize population
 pop = [[random.randint(0, 1) for _ in items] for _ in range(20)]
 
-# Evolve for 50 generations
 for _ in range(50):
     pop.sort(key=fitness, reverse=True)
     next_gen = pop[:4]
