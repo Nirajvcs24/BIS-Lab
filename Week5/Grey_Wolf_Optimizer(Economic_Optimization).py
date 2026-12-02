@@ -1,5 +1,6 @@
 import random
 
+print("Name : Niraj V , USN : 1BM24CS192")
 def profit(x):
     return (50 * x[0] + 40 * x[1]) - (2 * x[0]**2 + 1.5 * x[1]**2 + 3 * x[0] * x[1])
 
